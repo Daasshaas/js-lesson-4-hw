@@ -1,0 +1,21 @@
+{
+  "name": "new-project",
+  "version": "1.0.0",
+  "description": "my first project node js",
+  "homepage": "https://github.com/Daasshaas/js-lesson-4-hw#readme",
+  "bugs": {
+    "url": "https://github.com/Daasshaas/js-lesson-4-hw/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Daasshaas/js-lesson-4-hw.git"
+  },
+  "license": "ISC",
+  "author": "\"Даша\"",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "node index.js"
+  }
+}
